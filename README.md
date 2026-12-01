@@ -3,7 +3,7 @@
 D'Arcraw.i2p is intended to be a decentralized, content-addressed netDb, a self-updating crawl
 loop, and the distributed scrape orchestrator that ties peers into one real-time
 index. Every part is built around one fixed, non-learned content gate. The
-orchestrator is per-peer, not a central server. `ORCHESTRATOR.md` documents the design
+orchestrator is per-peer, instead of a central server. `ORCHESTRATOR.md` documents the design
 and the reasoning behind each subsystem.
 
 The core is header-only under `include/darcraw`. The only dependency is OpenSSL, used
